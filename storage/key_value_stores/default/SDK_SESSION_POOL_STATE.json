@@ -1,0 +1,71 @@
+{
+  "usableSessionsCount": 2,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_eNY1dvWfGb",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-10-18T15:02:48.059Z",
+      "createdAt": "2025-10-18T14:12:48.059Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_41piWNZUgh",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "AEC",
+            "value": "AaJma5s9OsTSOzUuKJZbuQIqzwjwCqj_F6h90cGu7M_9tPZkTDg-i0GLlQ",
+            "expires": "2026-04-16T14:12:51.684Z",
+            "domain": "google.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": false,
+            "creation": "2025-10-18T14:12:52.701Z",
+            "lastAccessed": "2025-10-18T14:12:52.701Z"
+          },
+          {
+            "key": "NID",
+            "value": "525=L-PV7ISl1oRvtDH1u-MtVmGBOHn6jICOg6GJPCcSa_VK-tQU-85sVgvHsq04GJqcM0bq3Uq6erMOYu9xdFvocqvFBPYYayQ6pSsxkMu4T3voIyoJEsdJRJiHOlnsZmjVe0JW5O_COMLiXu23Ae4PlQKcK7dQLscPcfjsPLsSWCjPq-g5KIzPaOtL2m6E6DH-3rvCDrMWoUtKW2NRYLU",
+            "expires": "2026-04-19T14:12:51.684Z",
+            "domain": "google.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": false,
+            "creation": "2025-10-18T14:12:52.708Z",
+            "lastAccessed": "2025-10-18T14:12:52.708Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2025-10-18T15:02:48.063Z",
+      "createdAt": "2025-10-18T14:12:48.063Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    }
+  ]
+}

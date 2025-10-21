@@ -1,0 +1,9 @@
+{
+	"id": "rGu2aeQORKjZPDJ",
+	"json": "{\"id\":\"rGu2aeQORKjZPDJ\",\"url\":\"https://www.google.com/\",\"loadedUrl\":\"https://www.google.com/\",\"uniqueKey\":\"https://www.google.com\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2025-10-18T14:12:55.711Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.google.com",
+	"url": "https://www.google.com/"
+}
